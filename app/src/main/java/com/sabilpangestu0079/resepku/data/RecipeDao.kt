@@ -1,4 +1,4 @@
-package com.sabilpangestu.resepku.data
+package com.sabilpangestu0079.resepku.data
 
 import androidx.room.*
 import kotlinx.coroutines.flow.Flow

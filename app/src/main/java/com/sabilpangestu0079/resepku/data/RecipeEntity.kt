@@ -1,4 +1,4 @@
-package com.sabilpangestu.resepku.data
+package com.sabilpangestu0079.resepku.data
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

@@ -1,4 +1,4 @@
-package com.sabilpangestu.resepku.data
+package com.sabilpangestu0079.resepku.data
 
 import android.content.Context
 import androidx.room.Database
