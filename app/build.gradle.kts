@@ -7,11 +7,11 @@ plugins {
 
 android {
 
-    namespace = "com.sabilpangestu0079.mobpro1"
+    namespace = "com.sabilpangestu0079.resepku"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.sabilpangestu0079.mobpro1"
+        applicationId = "com.sabilpangestu0079.resepku"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

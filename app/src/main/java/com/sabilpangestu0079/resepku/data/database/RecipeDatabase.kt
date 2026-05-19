@@ -1,13 +1,15 @@
-package com.sabilpangestu0079.resepku.data
+package com.sabilpangestu0079.resepku.data.database
 
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
+import com.sabilpangestu0079.resepku.data.dao.RecipeDao
+import com.sabilpangestu0079.resepku.data.entity.IngredientEntity
+import com.sabilpangestu0079.resepku.data.entity.RecipeEntity
 
-@Database(entities = [RecipeEntity::class], version = 1)
+@Database(entities = [RecipeEntity::class, IngredientEntity::class], version = 1, exportSchema = false)
 abstract class RecipeDatabase : RoomDatabase() {
-
     abstract fun recipeDao(): RecipeDao
 
     companion object {
@@ -21,7 +23,6 @@ abstract class RecipeDatabase : RoomDatabase() {
                     RecipeDatabase::class.java,
                     "recipe_database"
                 ).build()
-
                 INSTANCE = instance
                 instance
             }

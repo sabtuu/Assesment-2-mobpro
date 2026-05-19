@@ -3,9 +3,9 @@ package com.sabilpangestu0079.resepku.viewmodel
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import com.sabilpangestu0079.resepku.data.RecipeDatabase
+import com.sabilpangestu0079.resepku.data.database.RecipeDatabase
 import com.sabilpangestu0079.resepku.data.RecipeEntity
-import com.sabilpangestu0079.resepku.data.RecipeRepository
+import com.sabilpangestu0079.resepku.data.repository.RecipeRepository
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.stateIn
